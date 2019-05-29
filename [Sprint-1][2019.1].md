@@ -11,8 +11,13 @@ palavras-chave: feature, fix, refactor, docs...
 ### Politica de commits
 
 `feat: add beta sequence
+
 ^--^  ^---------------^
+
 |     |
+
 |     +-> Summary in present tense.
+
 |
+
 +-------> Type: chore, docs, feat, fix, refactor, style, or test.`
