@@ -16,3 +16,7 @@ feat: add beta sequence
 |     +-> Summary in present tense.  
 |  
 +-------> Type: chore, docs, feat, fix, refactor, style, or test.  
+
+### Documentação
+
+Para a documentação seguirá o padrão do RubyDoc e será feita em comentários de uma linha. O padrão de código que será utilizado será reenforçado pela gema Rubocop, um analisador de código estático.
