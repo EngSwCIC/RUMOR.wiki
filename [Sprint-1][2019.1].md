@@ -60,8 +60,6 @@ feat: add beta sequence
 
 ### Regra de negócio
 
-## Regras de Negócio 
-
 As regras de negócio definidas para projeto são:
 
 **1. Consulta de cardápio**
