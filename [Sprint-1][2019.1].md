@@ -1,3 +1,7 @@
+### Descrição do projeto:
+
+O projeto visa construir um software capaz de fornecer aos estudantes da UNB uma tabela organizada com todos os almoços, jantares e cafés da manhã disponíveis no RU. Serão mostrados na tabela todos os horários de início das refeições, o dia que determinada refeição estará disponível e as opções possíveis de escolha. Será possível os alunos avaliarem as refeições com notas de 1 a 5 com o intuito do RU conseguir receber um feedback e poder evoluir a partir disso. Os alunos precisarão de uma conta para acessar o sistema e irão ser disponibilizadas contas administradoras. As contas administradoras terão funcionalidades que ajudarão o RU a manipular os dados obtidos, a conta administradora também poderá criar menus livremente. Ao final do projeto os estudantes poderão se informar sobre os menus do RU e poderão dar suas opiniões de forma mais prática com o objetivo de aprimorar o RU.
+
 ### Papéis para a sprint 1:
 
 - Scrum Master : Caio Italo
