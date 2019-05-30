@@ -1,3 +1,24 @@
+### Papéis para a sprint 1:
+
+- Scrum Master : Caio Italo
+- Product Owner : Gabriel Vasconcelos
+- Developer : Antonio Souza
+- Developer : Victor Ferreira
+
+### Papéis para a sprint 2:
+
+- Scrum Master : Gabriel Vasconcelos
+- Product Owner : Victor Ferreira
+- Developer : Antonio Souza
+- Developer : Caio Italo
+
+### Papéis para a sprint 3:
+
+- Scrum Master : Antonio Souza
+- Product Owner : Gabriel Vasconcelos
+- Developer : Victor Ferreira
+- Developer : Caio Italo
+
 ### Política de Branch
 Cada feature desenvolvida sera baseada em uma issue, para isso será criada um branch com o padrão:
 
