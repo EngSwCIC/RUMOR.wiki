@@ -33,7 +33,7 @@ O projeto visa construir um software capaz de fornecer aos estudantes da UNB uma
 | 23 | Como um administrador, eu gostaria de gerenciar os administradores cadastrados.  | 5     | Antônio     |
 | 22 | Como um administrador, eu gostaria de cadastrar novos administradores            | 5     | Antônio     |
 | 21 | Como um administrador, eu quero saber quais são as refeições mais bem avaliadas  | 5     | Victor      |
-| 18 | Como um administrador, eu quero ver o resultado das pesquisas de satisfação      | 3     | Caio        |
+| 18 | Como um administrador, eu quero ter acesso ao relatórios do RU separados por refeição      | 3     | Caio        |
 | 12 | Como um usuário, eu quero visualizar o horário de funcionamento dos restaurantes | 8     | Victor      |
 | 9  | Como um administrador, eu quero ter gerenciar os cardápios já cadastrados        | 8     | Gabriel     |
 | 8  | Como um administrador, eu quero ter acesso aos cardápios já cadastrados          | 3     | Gabriel     |
